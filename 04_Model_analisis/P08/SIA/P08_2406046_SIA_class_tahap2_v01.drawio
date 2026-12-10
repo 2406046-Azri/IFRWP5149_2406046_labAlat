@@ -1,0 +1,130 @@
+<mxfile host="Electron">
+  <diagram name="Class LAB" id="p8">
+    <mxGraphModel dx="1018" dy="648" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1040" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c3" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=none;startSize=30;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&lt;b&gt;Peralatan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="226" width="320" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- ketersediaan: boolean" vertex="1">
+          <mxGeometry height="22" width="320" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- kondisi: KondisiPeralatan" vertex="1">
+          <mxGeometry height="22" width="320" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- keadaan: boolean" vertex="1">
+          <mxGeometry height="22" width="320" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="c3" style="line;strokeWidth=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ tambah(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ ubah(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="133" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ hapus(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ periksaKetersediaan(): boolean" vertex="1">
+          <mxGeometry height="22" width="320" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="c3" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ periksaKondisi(): KondisiPeralatan" vertex="1">
+          <mxGeometry height="22" width="320" y="199" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=none;startSize=30;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&lt;b&gt;Peminjaman&lt;/b&gt;" vertex="1">
+          <mxGeometry height="192" width="320" x="660" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- nomorPengajuan: String" vertex="1">
+          <mxGeometry height="22" width="320" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- status: StatusPeminjaman" vertex="1">
+          <mxGeometry height="22" width="320" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="c13" style="line;strokeWidth=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ ajukan(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ prosesKeputusan(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="c13" style="line;strokeWidth=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="aturan: pengembalian hanya bila status" vertex="1">
+          <mxGeometry height="22" width="320" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="c13" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Dipinjam; berakhir Selesai" vertex="1">
+          <mxGeometry height="22" width="320" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=none;startSize=30;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&lt;b&gt;Pengembalian&lt;/b&gt;" vertex="1">
+          <mxGeometry height="116" width="320" x="660" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="c22" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- tanggalKembali: Date" vertex="1">
+          <mxGeometry height="22" width="320" y="35" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="c22" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="- kondisiSaatKembali: KondisiPeralatan" vertex="1">
+          <mxGeometry height="22" width="320" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" parent="c22" style="line;strokeWidth=1;strokeColor=#6c8ebf;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="320" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" parent="c22" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="+ catatPengembalian(): void" vertex="1">
+          <mxGeometry height="22" width="320" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=none;startSize=44;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="«enumeration»&lt;br&gt;&lt;b&gt;KondisiPeralatan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="170" x="60" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" parent="c27" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Baik" vertex="1">
+          <mxGeometry height="22" width="170" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" parent="c27" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Rusak Ringan" vertex="1">
+          <mxGeometry height="22" width="170" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" parent="c27" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Rusak Berat" vertex="1">
+          <mxGeometry height="22" width="170" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" parent="1" style="swimlane;html=1;fontStyle=0;childLayout=none;startSize=44;collapsible=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="«enumeration»&lt;br&gt;&lt;b&gt;StatusPeminjaman&lt;/b&gt;" vertex="1">
+          <mxGeometry height="142" width="190" x="260" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" parent="c31" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Menunggu Keputusan" vertex="1">
+          <mxGeometry height="22" width="190" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" parent="c31" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Ditolak" vertex="1">
+          <mxGeometry height="22" width="190" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" parent="c31" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Dipinjam" vertex="1">
+          <mxGeometry height="22" width="190" y="93" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" parent="c31" style="text;html=1;align=left;verticalAlign=middle;spacingLeft=6;" value="Selesai" vertex="1">
+          <mxGeometry height="22" width="190" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" edge="1" parent="1" source="c3" style="html=1;rounded=0;endArrow=none;exitX=1;exitY=0.12389380530973451;entryX=0;entryY=0.14583333333333334;" target="c13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" connectable="0" parent="c36" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;" value="merujuk peralatan yang dipinjam" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c38" connectable="0" parent="c36" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;" value="1" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-128" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c39" connectable="0" parent="c36" style="edgeLabel;html=1;align=center;verticalAlign=middle;fontSize=12;" value="0..*" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="124" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c40" parent="1" style="shape=note;size=14;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;fillColor=#fff2cc;strokeColor=#d6b656;" value="Multiplisitas Peralatan 1 : Peminjaman 0..*. Satu pengajuan merujuk tepat satu peralatan (Tabel 5.1 langkah 1, 2, dan 6).&lt;br&gt;Satu peralatan dapat muncul pada banyak pengajuan sepanjang waktu, sesudah pengembalian tercatat (LAB-UC11)." vertex="1">
+          <mxGeometry height="56" width="920" x="60" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
